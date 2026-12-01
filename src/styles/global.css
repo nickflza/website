@@ -1,0 +1,77 @@
+@import '@fontsource/jetbrains-mono';
+@import '@fontsource-variable/inter';
+
+:root {
+  --rp-base: #191724;
+  --rp-surface: #1f1d2e;
+  --rp-overlay: #26233a;
+  --rp-muted: #6e6a86;
+  --rp-subtle: #908caa;
+  --rp-text: #e0def4;
+  --rp-love: #eb6f92;
+  --rp-gold: #f6c177;
+  --rp-rose: #ebbcba;
+  --rp-pine: #31748f;
+  --rp-foam: #9ccfd8;
+  --rp-iris: #c4a7e7;
+}
+
+
+body {
+  background-color: var(--rp-base);
+  color: var(--rp-text);
+  font-family: 'JetBrains Mono';
+}
+
+.container {
+  padding: 0.5rem;
+  width: 40rem;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+fieldset {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem 1rem;
+}
+
+fieldset table {
+  border-collapse: separate;
+  border-spacing: 0 0.35rem;
+}
+
+fieldset td {
+  padding: 0.1rem 0.75rem 0.1rem 0;
+  vertical-align: top;
+}
+
+fieldset td:first-child {
+  min-width: 6rem;
+  font-weight: 600;
+}
+
+fieldset legend {
+  font-weight: 800;
+}
+
+a {
+  color: var(--rp-rose);
+}
+
+a:visited {
+  color: var(--rp-iris);
+}
+
+span {
+  color: var(--rp-muted);
+}
+
+.logo {
+  font-family: 'Inter';
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

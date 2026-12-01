@@ -1,4 +1,8 @@
 ---
+import Layout from "../layouts/layout.astro";
+import Contact from "../components/contact.astro";
+import Links from "../components/links.astro";
+import Badges from "../components/badges.astro";
 ---
 
 <html lang="en">
@@ -8,9 +12,29 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<Layout>
+			<main>
+				<h1 class="logo">stardxst</h1>
+				<p>hi, i'm stardxst (also known as nickflza)</p>
+
+				<h2 id="about" aria-label="about me">
+					about me
+				</h2>
+				<p>
+					i'm an Italian student that writes code and plays rhythm
+					games, i currently write programs in rust, java and python.
+					i also make websites using astro and tailwindcss (or bare
+					css).
+				</p>
+
+				<Contact />
+				<Links />
+				<Badges />
+
+				<footer><span>copyright 2026 stardxst</span></footer>
+			</main>
+		</Layout>
 	</body>
 </html>
