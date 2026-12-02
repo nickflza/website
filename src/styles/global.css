@@ -80,6 +80,7 @@ pre code {
   background: none;
   color: var(--rp-text);
   font-size: 1em;
+  white-space: pre-wrap;
 }
 
 code {
@@ -88,6 +89,8 @@ code {
   color: var(--rp-foam);
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.9em;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 
