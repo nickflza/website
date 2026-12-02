@@ -69,6 +69,28 @@ span {
   color: var(--rp-muted);
 }
 
+pre {
+  border-radius: 6px;
+  background: var(--rp-surface);
+  text-wrap: inherit;
+}
+
+pre code {
+  padding: 0;
+  background: none;
+  color: var(--rp-text);
+  font-size: 1em;
+}
+
+code {
+  border-radius: 4px;
+  background: var(--rp-overlay);
+  color: var(--rp-foam);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+}
+
+
 .logo {
   font-family: 'Inter';
 }

@@ -1,0 +1,49 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Footer from "../components/footer.astro";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+	</head>
+	<body>
+		<Layout>
+			<main>
+				<a href="/">go back home</a>
+				<h1>badges</h1>
+				<p>add my 88x31</p>
+
+				<a href="https://stardxst.cc">
+					<img
+						src="/badges/stardxst.gif"
+						alt="stardust"
+						height="31"
+						width="88"
+					/>
+				</a>
+
+				<pre><code>&lt;a href="https://stardxst.cc"&gt;&lt;img src="https://stardxst.cc/badges/stardxst.gif" alt="stardust" height="31" width="88" /&gt;&lt;/a&gt;</code></pre>
+
+				<p>stardxst CDN</p>
+
+				<a href="https://cdn.stardxst.cc">
+					<img
+						src="https://stardxst.cc/badges/stardxst-cdn.gif"
+						alt="stardust content delivery network"
+						height="31"
+						width="88"
+					/>
+				</a>
+
+				<pre><code>&lt;a href="https://cdn.stardxst.cc"&gt;&lt;img src="https://stardxst.cc/badges/stardxst-cdn.gif" alt="stardust content delivery network" height="31" width="88" /&gt;&lt;/a&gt;</code></pre>
+
+				<Footer />
+			</main>
+		</Layout>
+	</body>
+</html>
